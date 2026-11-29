@@ -24,7 +24,7 @@
 <main>
 <h1>Privacy Policy – Park It!</h1>
 <p class="meta">Developer: R3ter · App: Park It! (Android package <code>com.r3ter.parkit</code>)<br>
-Effective date: November 21, 2026<br>Updated: November 24, 2026 (iPhone version)</p>
+Effective date: November 21, 2026<br>Updated: November 29, 2026 (more ad partners)</p>
 
 <p>This policy explains what information is handled when you play <strong>Park It!</strong>
 (“the game”). The game has no accounts and no sign-in, and the developer does not collect,
@@ -36,7 +36,7 @@ Google Analytics for Firebase, as described in section 3.</p>
 controls, camera options) are saved only in the game’s private storage on your device. This data is
 never sent to the developer or to anyone else, and it is deleted when you uninstall the game.</p>
 
-<h2>2. Advertising (Google AdMob)</h2>
+<h2>2. Advertising (Google AdMob and partners)</h2>
 <p>The game is free and shows ads: full-screen ads between some levels, and optional rewarded ads you
 can choose to watch to continue after a crash or to skip a level. Ads are provided by
 <strong>Google AdMob</strong>, part of Google LLC.</p>
@@ -53,6 +53,20 @@ SDK may still process limited information, such as:</p>
 <p>Learn more in <a href="https://policies.google.com/technologies/partner-sites">How Google uses
 information from sites or apps that use its services</a> and in the
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p><strong>Ad partners through AdMob mediation.</strong> To fill more ads, AdMob may offer an ad request to
+two other ad networks, which bid for it. Both take part in Google Play’s Families Self-Certified Ads SDK
+Program. The ad networks used by the Android version are:</p>
+<ul>
+  <li><strong>Unity Ads</strong> (Unity Technologies) –
+  <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">privacy policy</a>;</li>
+  <li><strong>Liftoff Monetize</strong> (Liftoff Mobile, formerly Vungle) –
+  <a href="https://liftoff.io/privacy-policy/">privacy policy</a>.</li>
+</ul>
+<p>These partners receive each request with the same child-directed setting, and the game also tells them
+that you have not consented to personalised ads or to the sale of your data, so they too show only
+non-personalised ads. When one of them supplies an ad, its SDK in the game may process limited
+information of the kinds listed above (device and app information, IP address, and how ads are shown and
+tapped) to show and measure the ad and to prevent fraud, under its own privacy policy.</p>
 
 <h2>3. Game statistics (Google Analytics for Firebase) and Remote Config</h2>
 <p>The game uses <strong>Google Analytics for Firebase</strong>, a Google service, to count how the
@@ -78,8 +92,11 @@ your payment details; the game only learns which item was bought, so it can deli
 permanent purchases (such as “Remove ads”) from Google Play when you reinstall.</p>
 
 <h2>5. Internet connection</h2>
-<p>The game checks whether your device is online (by contacting a Google connectivity-check address)
-so it can load ads and verify purchases. No personal information is sent with this check.</p>
+<p>The game needs the internet to load ads and verify purchases, so it reads your device’s own connection
+status (whether Android reports that the network has working internet access) and, when Android cannot
+confirm the connection, contacts Google’s (<code>connectivitycheck.gstatic.com</code>) or Cloudflare’s
+(<code>cp.cloudflare.com</code>) connectivity check. No personal information is sent with this check (as
+with any internet request, the server sees your IP address).</p>
 
 <h2>6. Children</h2>
 <p>The game is suitable for all ages. Because every ad request is child-directed and non-personalised,
@@ -88,9 +105,10 @@ collect personal information from children. If you believe a child has provided 
 through the game, please contact us and we will help remove it.</p>
 
 <h2>7. Data sharing and security</h2>
-<p>The developer does not sell, rent or share personal information. The only third party receiving
-data from the game is Google (AdMob, Firebase and Google Play), as described above, under its own privacy policy.
-Data sent by the Google SDKs is transmitted using encrypted connections.</p>
+<p>The developer does not sell, rent or share personal information. The only third parties receiving
+data from the game are Google (AdMob, Firebase and Google Play) and the ad partners listed in section 2
+(Unity Ads and Liftoff Monetize), as described above, each under its own privacy policy. Data sent by these SDKs is
+transmitted using encrypted connections.</p>
 
 <h2>8. Data retention and deletion</h2>
 <p>Game progress stays on your device until you uninstall the game or clear its data. Game
@@ -101,15 +119,17 @@ account and device settings.</p>
 <h2>iPhone version (App Store)</h2>
 <p>This policy also covers the game's iPhone version from Apple's App Store. On iPhone:</p>
 <ul>
-<li><strong>Advertising.</strong> Ads are served by Google AdMob as described above. On iPhone every ad request is
+<li><strong>Advertising.</strong> Ads are served by Google AdMob only (the iPhone version does not use the other ad
+partners). On iPhone every ad request is
 non-personalised and tagged for child-directed treatment, just like on Android: the game does not use your device's
 advertising identifier (IDFA), does not track you across other companies' apps or websites, and does not show
 Apple's tracking prompt.</li>
 <li><strong>Analytics.</strong> The iPhone version does not send game analytics to Google Firebase. Your progress and
 settings stay on your device.</li>
 <li><strong>Purchases.</strong> The iPhone version has no in-app purchases.</li>
-<li><strong>Internet check.</strong> The game checks that it is online by contacting Google's connectivity check
-(connectivitycheck.gstatic.com). No personal data is sent with it.</li>
+<li><strong>Internet check.</strong> The game checks that it is online by contacting Google's
+(connectivitycheck.gstatic.com) or Cloudflare's (cp.cloudflare.com) connectivity check. No personal data is sent with
+it.</li>
 </ul>
 
 <h2>9. Changes to this policy</h2>
