@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kickoff Crew – Privacy Policy</title>
+<style>
+  :root { --bg: #ffffff; --text: #1d1f26; --muted: #5b6270; --accent: #1f6fd8; --line: #e3e6ee; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161c2c; --text: #eef1f7; --muted: #aab4cc; --accent: #7fb6ff; --line: #2b3550; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 16px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { margin: 0 0 4px; font-size: 28px; }
+  h2 { margin-top: 32px; font-size: 20px; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+  .meta { color: var(--muted); margin: 0 0 24px; }
+  a { color: var(--accent); }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy – Kickoff Crew</h1>
+<p class="meta">Developer: Grinning Trout · App: Kickoff Crew (Android package <code>com.r3ter.kickoffcrew</code>)<br>
+Effective date: 13 December 2026</p>
+
+<p>This policy explains what information is handled when you play <strong>Kickoff Crew</strong> (“the game”), a
+football (soccer) strategy game in which you drop star players onto the pitch to beat a rival team, alone against
+the computer or together with a friend on the same Wi-Fi. The game has no accounts and no sign-in, it never asks you
+to type in anything about yourself, and the developer does not collect, store or sell your personal information.
+The developer runs no game servers. Kickoff Crew is not directed at children; it targets players aged 13 and
+over.</p>
+
+<h2>1. Information the game keeps on your device</h2>
+<p>Your progress (trophies, the arenas you unlocked, your star cards and their levels, your deck, your chests and
+their unlock timers, the trophy road rewards you claimed, the goals counted toward the goal chest and the daily gift
+streak), your coins and gems, the daily shop offers, the tutorial steps you have seen, your settings and a few
+counters the game needs to space out its ads are saved only in the game's private storage on your device. If you
+bought ad removal or a starter pack, the game also keeps a note of it there (Google Play stays the record, see
+section 4). This data is not sent to the developer, and it is deleted when you uninstall the game.</p>
+
+<h2>2. Co-op with a friend on the same Wi-Fi</h2>
+<p>In co-op, two phones on the same local network (the same Wi-Fi, or one phone's hotspot) play one match together.
+This works only on your local network and never passes through any server of ours:</p>
+<ul>
+  <li><strong>Finding a room:</strong> the phone that hosts a room announces it about once a second with a small UDP
+  broadcast on the local network. The announcement contains the room's player name, the co-op mode, the arena and
+  the game version. A phone on the JOIN screen listens for these announcements to list the rooms nearby. Anyone on the
+  same local network could receive these announcements while a room is open; they stop when the room closes. A room
+  can also be joined by typing its room code, which is made from the last two parts of the host phone's local IP
+  address.</li>
+  <li><strong>Playing:</strong> the two phones then connect directly to each other over the local network. The guest
+  sends its player name, its deck and star levels and the cards it plays; the host sends the match state (players,
+  ball, score, energy and clock). This match data stays between the two phones and is not stored after the
+  match.</li>
+  <li><strong>Permissions:</strong> for this the game uses Android's <code>ACCESS_WIFI_STATE</code> and
+  <code>CHANGE_WIFI_MULTICAST_STATE</code> permissions, so the phone keeps receiving room announcements while you look
+  for a room (a Wi-Fi multicast lock, released when you leave the JOIN screen). The game does not use your location
+  and does not scan for or collect information about other devices or Wi-Fi networks.</li>
+</ul>
+<p>Analytics (section 3) only records that a co-op match started and ended, with the mode, whether you hosted or joined, the
+result and how long it took; it does not receive the other player's name or the match data.</p>
+
+<h2>3. Game analytics (Google Firebase)</h2>
+<p>To understand how the game is played and improve it (for example which arenas are too hard, and where players
+stop playing), the game uses <strong>Google Analytics for Firebase</strong> and <strong>Firebase Remote
+Config</strong>, provided by Google LLC. They receive events such as:</p>
+<ul>
+  <li><strong>Matches and progress:</strong> starting, winning, losing, drawing or leaving a match, with the arena,
+  the time it took, the goals scored and conceded, how many times a match was started in that arena and lost in a
+  row, trophy changes, arenas unlocked, chests opened, star cards upgraded, deck changes, finishing the tutorial and
+  the furthest arena reached;</li>
+  <li><strong>Co-op:</strong> when a co-op match started and ended, with the mode, whether you hosted or joined, the result
+  and its length;</li>
+  <li><strong>Where you leave:</strong> the screen or arena you were on when you switched away from the app or
+  closed it;</li>
+  <li><strong>Ads:</strong> when a rewarded video was offered, when an ad break or a rewarded video was shown, and
+  whether a rewarded video was watched to the end, and when no video was available;</li>
+  <li><strong>Purchases:</strong> when the ad-removal offer, the shop or the starter pack was shown, when a purchase
+  button was tapped, which product it was, and whether the purchase completed or failed (and why, for example
+  cancelled);</li>
+  <li><strong>Game features:</strong> collecting the daily gift (which day of the streak, and whether it was
+  doubled), buying daily shop items with coins or gems, and claiming trophy road rewards;</li>
+  <li><strong>Connection:</strong> whether the “no internet” screen was shown, and on which screen;</li>
+  <li>device and app information, such as device model, operating system version, language, country and app
+  version, and an app-instance identifier created by Firebase.</li>
+</ul>
+<p>Remote Config only downloads game settings (such as how often ads appear); it does not identify you personally.
+Where the consent form described in section 4 applies, Firebase's advertising features follow the choice you make
+there. Learn more in <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+
+<h2>4. Advertising (Google AdMob and its mediation partners)</h2>
+<p>The game is free and shows ads: a banner on the menu screens (home, cards, shop and trophy road; never during a
+match), a full-screen ad on the result screen after some matches (never during a match and never in your first two
+matches), and optional rewarded videos you can choose to watch for a reward (double the coins of a win, a free chest
+after a loss, an hour off an unlocking chest, free coins in the shop, a doubled daily gift, or the coins you are
+missing for a card upgrade). Ads are provided by <strong>Google AdMob</strong>, part of Google LLC, and are limited to
+content suitable for teens.</p>
+<p>Before any ad is requested, the game uses Google's <strong>User Messaging Platform (UMP)</strong> to check what
+consent, if any, is required where you are and, where required (for example in the EEA, the UK and Switzerland, or
+under relevant US state privacy laws), shows you a consent form. Ads are <strong>personalised only where you
+consent</strong>; otherwise they are non-personalised. Because Kickoff Crew is not a Families-policy app (it targets
+players 13 and over, not children), the game may use your device's <strong>advertising ID</strong> for ad delivery,
+measurement and fraud prevention, and — where you have consented — for ad personalisation. Where the law gives you
+the right to change your choice later, the game's shop has a <strong>Privacy options</strong> button that opens the
+consent form again. You can also reset or delete your advertising ID in your Android settings.</p>
+<p>To show and measure ads and to prevent fraud, the Google Mobile Ads SDK may process information such as device
+and app information, your IP address (which may be used to estimate your general location), your advertising ID
+where applicable, and how ads are shown and tapped. Learn more in
+<a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps
+that use its services</a> and in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p><strong>Ad partners through AdMob mediation.</strong> To fill more ads, AdMob may offer an ad request to other ad
+networks, which bid for it. The ad networks used by the game are:</p>
+<ul>
+  <li><strong>Unity Ads</strong> (Unity Technologies) –
+  <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">privacy policy</a>;</li>
+  <li><strong>Liftoff Monetize</strong> (Liftoff Mobile, formerly Vungle) –
+  <a href="https://liftoff.io/privacy-policy/">privacy policy</a>.</li>
+</ul>
+<p>When one of them supplies an ad, its SDK in the game may process the same kinds of information as AdMob (device
+and app information, IP address, advertising ID where applicable, and how ads are shown and tapped), under its own
+privacy policy. Your consent choice from the consent form is passed on to these partners, and they personalise ads
+only where you have consented.</p>
+
+<h2>5. In-app purchases (Google Play Billing)</h2>
+<p>You can remove the banner and the ad breaks with a one-time purchase (or a sale price offered instead); rewarded
+videos stay available because you choose to watch them. You can also buy a one-time <strong>starter pack</strong>
+(ad removal plus gems and an Epic chest) and <strong>gem packs</strong>, which can be bought again. Purchases are
+handled entirely by <strong>Google Play</strong>. The developer never receives your payment details; the game only
+learns which product was bought, so it can deliver it. The ad removal (and the starter pack's ad removal) is
+restored from Google Play on every launch and on a new phone (a reinstall gets it back; a refund removes it). Gems
+are kept on your device with your progress, so like your progress they are lost if the app is uninstalled.</p>
+
+<h2>6. Internet connection</h2>
+<p>The game is funded by ads, so it needs an internet connection to play: it checks whether your device is online
+using Android's network status and short requests to Google's connectivity check
+(<code>connectivitycheck.gstatic.com</code>) and Cloudflare's (<code>cp.cloudflare.com</code>), and shows a “no
+internet” screen until you are back online. These checks are plain web requests that download an empty response; no
+personal information is sent with them, although, as with any internet request, the server sees your IP address. A
+player who has purchased ad removal (<code>remove_ads</code>, <code>remove_ads_sale</code> or the starter pack) is
+never blocked by this screen.</p>
+
+<h2>7. Children</h2>
+<p>Kickoff Crew is intended for players aged 13 and over. It is not directed at children under 13 and is not offered
+under Google Play's Families policy. The developer does not knowingly collect personal information from children
+under 13. If you believe a child has provided personal information through the game, please contact us and we will
+help remove it.</p>
+
+<h2>8. Data sharing and security</h2>
+<p>The developer does not sell, rent or share your personal information, and does not sell personal data. The only
+third parties receiving data from the game are Google (Firebase, AdMob and Google Play), the AdMob mediation partners
+listed in section 4 (Unity Ads and Liftoff Monetize) and the connectivity checks in section 6, as described above,
+each under its own privacy policy. Data sent by these SDKs is transmitted using encrypted connections. Co-op match
+data (section 2) travels only between the two phones on your local network.</p>
+
+<h2>9. Data retention and deletion</h2>
+<p>Game progress stays on your device until you uninstall the game or clear its data; uninstalling removes it. The
+developer holds no copy of it. Analytics data is kept by Google Analytics for up to 14 months. You can reset your
+advertising ID in Android settings, and you can ask for the analytics and advertising data linked to your app
+instance in Firebase and AdMob to be deleted by writing to the address below. Data held by Unity Ads and Liftoff
+Monetize can also be deleted on request under their privacy policies linked in section 4.</p>
+
+<h2>10. Changes to this policy</h2>
+<p>If this policy changes, the updated version will be posted at this address with a new effective date.</p>
+
+<h2>11. Contact</h2>
+<p>Questions about this policy or the game, or a deletion request: Grinning Trout,
+<a href="mailto:waleed.sukhon77@gmail.com">waleed.sukhon77@gmail.com</a></p>
+</main>
+</body>
+</html>
