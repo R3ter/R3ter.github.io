@@ -24,7 +24,7 @@
 <main>
 <h1>Privacy Policy – Zombie Surge</h1>
 <p class="meta">Developer: R3ter · App: Zombie Surge (Android package <code>com.r3ter.zombiesurge</code>)<br>
-Effective date: November 7, 2026<br>Updated: November 24, 2026 (iPhone version)</p>
+Effective date: November 7, 2026<br>Updated: November 24, 2026 (iPhone version); December 28, 2026 (internet check)</p>
 
 <p>This policy explains what information is handled when you play <strong>Zombie Surge</strong>
 (“the game”). The game has no accounts and no sign-in, and the developer does not collect, store or sell
@@ -84,11 +84,12 @@ and restores the ad removal from Google Play on every launch and on a new phone 
 back).</p>
 
 <h2>5. Internet connection</h2>
-<p>The game is funded by ads, so it normally needs an internet connection to play: it checks whether
-your device is online using Android's network status, and shows a "no internet" screen until you are
-back online. No personal information is sent with this check. A player who has purchased ad removal
-(<code>remove_ads</code>, <code>remove_ads_sale</code> or <code>starter_pack</code>) is exempt from this
-check and can play without an internet connection.</p>
+<p>The game is funded by ads, so it normally needs an internet connection to play; the first few runs can be played
+without one. It reads your device's own connection status (whether Android reports that the network has working
+internet access) and, when Android cannot confirm the connection, contacts Google's
+(<code>connectivitycheck.gstatic.com</code>) or Cloudflare's (<code>cp.cloudflare.com</code>) connectivity check. It shows
+a "No internet" screen until you are back online. No personal information is sent with this check (as with any internet
+request, the server sees your IP address). A player who has bought ad removal (<code>remove_ads</code>, <code>remove_ads_sale</code> or the starter pack) is never blocked by this screen and can play without an internet connection.</p>
 
 <h2>6. Children</h2>
 <p>Zombie Surge is not directed at children under 13 and is not offered under Google Play's Families
