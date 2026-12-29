@@ -1,6 +1,7 @@
 google.com, pub-1368824211967305, DIRECT, f08c47fec0942fa0
 # Liftoff Monetize (Vungle)
 vungle.com, 6b0c5006824b51cafc14e9a1, DIRECT, c107d686becd2d77
+liftoff.ai, 6b0c5006824b51cafc14e9a1, DIRECT, c107d686becd2d77
 # Unity Ads (Tank Blitz 800459607, Morio Vol2 800394575)
 unity.com, 800459607, DIRECT, 96cabb5fbdde37a7
 unity.com, 800394575, DIRECT, 96cabb5fbdde37a7
